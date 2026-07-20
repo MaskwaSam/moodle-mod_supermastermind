@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Super Master Mind">
+  <rect x="3" y="3" width="18" height="18" rx="3" fill="#111827"/>
+  <circle cx="8" cy="8" r="2" fill="#ef4444"/>
+  <circle cx="16" cy="8" r="2" fill="#f59e0b"/>
+  <circle cx="8" cy="16" r="2" fill="#10b981"/>
+  <circle cx="16" cy="16" r="2" fill="#3b82f6"/>
+</svg>
